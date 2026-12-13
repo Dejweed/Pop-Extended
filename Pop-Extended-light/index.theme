@@ -222,7 +222,7 @@ MaxSize=96
 Type=Scalable
 
 [64/mimetypes]
-Context=MimeTypes
+Context=Mimetypes
 Size=64
 MinSize=48
 MaxSize=96
@@ -341,7 +341,7 @@ MaxSize=512
 Type=Scalable
 
 [symbolic/mimetypes]
-Context=MimeTypes
+Context=Mimetypes
 Size=16
 MinSize=16
 MaxSize=512
@@ -651,7 +651,7 @@ Scale=2
 Type=Scalable
 
 [64@2x/mimetypes]
-Context=MimeTypes
+Context=Mimetypes
 Size=48
 MinSize=48
 MaxSize=512
