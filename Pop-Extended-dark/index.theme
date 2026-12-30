@@ -1,7 +1,9 @@
 [Icon Theme]
 Name=Pop Extended (Dark)
 Comment=Pop!_OS icon theme
-Inherits=Pop,Yaru,hicolor
+Inherits=Pop,Yaru,hicolor,breeze
+
+FollowsColorScheme=true
 
 DesktopDefault=48
 DesktopSizes=16,22,32,48,64,72,96,128,256
@@ -52,7 +54,7 @@ Size=16
 Type=Fixed
 
 [16/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=16
 Type=Fixed
 
@@ -116,7 +118,7 @@ Size=24
 Type=Fixed
 
 [24/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=24
 Type=Fixed
 
@@ -152,7 +154,7 @@ Size=32
 Type=Fixed
 
 [32/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=32
 Type=Fixed
 
@@ -184,7 +186,7 @@ Size=48
 Type=Fixed
 
 [48/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=48
 Type=Fixed
 
@@ -222,7 +224,7 @@ MaxSize=96
 Type=Scalable
 
 [64/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=64
 MinSize=48
 MaxSize=96
@@ -255,7 +257,7 @@ Size=128
 Type=Fixed
 
 [128/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=128
 Type=Fixed
 
@@ -282,7 +284,7 @@ Size=256
 Type=Fixed
 
 [256/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=256
 Type=Fixed
 
@@ -341,7 +343,7 @@ MaxSize=512
 Type=Scalable
 
 [symbolic/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=16
 MinSize=16
 MaxSize=512
@@ -400,7 +402,7 @@ Scale=2
 Type=Fixed
 
 [16@2x/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=16
 Scale=2
 Type=Fixed
@@ -469,7 +471,7 @@ Scale=2
 Type=Fixed
 
 [22@2x/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=22
 Scale=2
 Type=Fixed
@@ -526,7 +528,7 @@ Scale=2
 Type=Fixed
 
 [24@2x/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=24
 Scale=2
 Type=Fixed
@@ -569,7 +571,7 @@ Scale=2
 Type=Fixed
 
 [32@2x/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=32
 Scale=2
 Type=Fixed
@@ -607,7 +609,7 @@ Scale=2
 Type=Fixed
 
 [48@2x/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=48
 Scale=2
 Type=Fixed
@@ -645,7 +647,7 @@ Scale=2
 Type=Fixed
 
 [64@2x/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=64
 Scale=2
 Type=Fixed
@@ -677,7 +679,7 @@ Scale=2
 Type=Fixed
 
 [128@2x/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=128
 Scale=2
 Type=Fixed
@@ -715,7 +717,7 @@ Scale=2
 Type=Fixed
 
 [256@2x/mimetypes]
-Context=Mimetypes
+Context=MimeTypes
 Size=256
 Scale=2
 Type=Fixed
